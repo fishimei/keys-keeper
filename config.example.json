@@ -1,0 +1,7 @@
+{
+  "password": "change-me",
+  "listen": "127.0.0.1:8787",
+  "dataDir": "./data",
+  "sessionHours": 168,
+  "lowStockThreshold": 5
+}
